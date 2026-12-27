@@ -80,7 +80,7 @@ StockFlow/
 │   │   ├── core/
 │   │   ├── models/
 │   │   ├── schemas/
-│   │   ├── services/
+│   
 │   │   └── main.py
 │   │
 │   ├── tests/
